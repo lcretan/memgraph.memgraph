@@ -1,6 +1,6 @@
 {
   "dependencies": {
-    "@apollo/server": "^4.8.1",
+    "@apollo/server": "^5.5.1",
     "@neo4j/graphql": "^3.24.0",
     "apollo-server": "^3.12.0",
     "graphql": "^16.7.1",
